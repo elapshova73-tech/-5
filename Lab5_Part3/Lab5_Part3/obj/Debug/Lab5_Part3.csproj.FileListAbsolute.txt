@@ -1,0 +1,10 @@
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\bin\Debug\Lab5_Part3.exe.config
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\bin\Debug\Lab5_Part3.exe
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\bin\Debug\Lab5_Part3.pdb
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\obj\Debug\Lab5_Part3.csprojAssemblyReference.cache
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\obj\Debug\Lab5_Part3.Form1.resources
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\obj\Debug\Lab5_Part3.Properties.Resources.resources
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\obj\Debug\Lab5_Part3.csproj.GenerateResource.cache
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\obj\Debug\Lab5_Part3.csproj.CoreCompileInputs.cache
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\obj\Debug\Lab5_Part3.exe
+C:\Разработка приложений\Lab5_Part3\Lab5_Part3\obj\Debug\Lab5_Part3.pdb
